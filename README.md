@@ -3,8 +3,8 @@
 <br />
 <br />
 
-<p align="center"> go to my crappy strawpage i'd rather not use github for an entire about me. this site pmo</p>
-<p align="center">https://rrocket.straw.page</p>
+<p align="center"> go to my crappy under decorated rentry i'd rather not use github for an entire about me. this site pmo</p>
+<p align="center">https://rentry.co/shamu</p>
 
 <br />
 <br />
